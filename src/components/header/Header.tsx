@@ -77,7 +77,7 @@ const Header = () => {
               ? { fontFamily: "var(--font-noto-serif)" }
               : undefined
           }
-          className="px-6 w90 s:py-2.5 flex items-center justify-between py-3.5 max-sm:w-full max-sm:px-8 xl:py-2.75 2xl:py-3"
+          className="w90 s:py-2.5 flex items-center justify-between px-6 py-3.5 max-sm:w-full max-sm:px-8 xl:py-2.75 2xl:py-3"
         >
           {/* Logo for 1024 and more*/}
           <div className="hidden lg:block">
@@ -86,7 +86,7 @@ const Header = () => {
 
           {/* hamberger menu for mobile and tablet*/}
           <button onClick={() => setOpen(!open)} className="block lg:hidden">
-            <TextAlignJustify className="s:mx-2 s:my-3 s:size-8 s:stroke-3 size-7 stroke-2 cursor-pointer" />
+            <TextAlignJustify className="s:mx-2 s:my-3 s:size-8 s:stroke-3 size-7 cursor-pointer stroke-2" />
           </button>
 
           {/* Nav for 1024 */}

@@ -1,117 +1,72 @@
 "use client";
 
 import { useLocale, useTranslations } from "next-intl";
-import AnimatedArrowButton from "../AnimatedArrowButton";
+import Link from "next/link";
 import { cn } from "@/lib/utils";
 
-interface CTAProps {}
-
-const CTA = ({}: CTAProps) => {
+const CTA = () => {
   const t = useTranslations("HomePage.CTASection");
   const locale = useLocale();
+  const isFa = locale === "fa";
 
   return (
-    <div
-      className={cn(
-        "mt-50 flex w-full flex-col items-center px-6",
-        "3xl:mt-46",
-        "2xl:mt-42",
-        "xl:mt-36",
-        "lg:mt-30",
-        "mlg:mt-24",
-        "md:mt-20",
-        "sm:mt-18",
-        "s:mt-16",
-        "xss:mt-16",
-        "xs:mt-16",
-        "sm:px-8",
-      )}
-    >
-      {/* title */}
-      <div
-        className={cn(
-          "font-space mb-12 text-center text-[120px] leading-snug font-semibold",
+    <div className="mlg:mt-24 3xl:mt-46 mt-16 flex w-full flex-col items-center px-6 sm:mt-18 sm:px-8 md:mt-20 lg:mt-30 xl:mt-36 2xl:mt-42">
+      {/* Title */}
+      <div className="font-space s:text-[48px] mlg:mb-7 mlg:text-[72px] 3xl:mb-11 3xl:text-[112px] mb-6 text-center text-[42px] leading-snug font-semibold sm:mb-5 sm:text-[56px] md:mb-6 md:text-[64px] lg:mb-8 lg:text-[80px] xl:mb-9 xl:text-[92px] 2xl:mb-10 2xl:text-[104px]">
+        <span className={cn(isFa && "text-primary")}>{t("title.part1")}</span>
 
-          "3xl:text-[112px]",
-          "2xl:text-[104px]",
-          "xl:text-[92px]",
-          "lg:text-[80px]",
-          "mlg:text-[72px]",
-          "md:text-[64px]",
-          "sm:text-[56px]",
-          "s:text-[48px]",
-          "xss:text-[42px]",
-          "xs:text-[42px]",
-
-          "3xl:mb-11",
-          "2xl:mb-10",
-          "xl:mb-9",
-          "lg:mb-8",
-          "mlg:mb-7",
-          "md:mb-6",
-          "sm:mb-5",
-          "s:mb-6",
-          "xss:mb-6",
-          "xs:mb-6",
-        )}
-      >
-        <span className={cn(locale === "fa" && "text-primary")}>
-          {t("title.part1")}
-        </span>
-
-        <span className={cn(locale === "en" && "text-primary")}>
-          {t("title.part2")}
-        </span>
+        <span className={cn(!isFa && "text-primary")}>{t("title.part2")}</span>
 
         <span>{t("title.part3")}</span>
       </div>
 
-      {/* description xss */}
-      <div
-        className={cn(
-          "font-playfair xss:flex mb-15 hidden flex-col items-center text-center text-[40px] leading-relaxed",
-
-          "3xl:text-[38px]",
-          "2xl:text-[36px]",
-          "xl:text-[34px]",
-          "lg:text-[30px]",
-          "mlg:text-[28px]",
-          "md:text-[24px]",
-          "sm:text-[22px]",
-          "s:text-[20px]",
-          "xss:text-[18px]",
-          "xs:text-[18px]",
-
-          "3xl:mb-14",
-          "2xl:mb-13",
-          "xl:mb-12",
-          "lg:mb-10",
-          "mlg:mb-9",
-          "md:mb-8",
-          "sm:mb-7",
-          "s:mb-6",
-          "xss:mb-6",
-          "xs:mb-6",
-        )}
-      >
+      {/* Description — 400px and above */}
+      <div className="font-playfair xss:flex s:text-[20px] mlg:mb-9 mlg:text-[28px] 3xl:mb-14 3xl:text-[38px] mb-6 hidden flex-col items-center text-center text-[18px] leading-relaxed sm:mb-7 sm:text-[22px] md:mb-8 md:text-[24px] lg:mb-10 lg:text-[30px] xl:mb-12 xl:text-[34px] 2xl:mb-13 2xl:text-[36px]">
         <span>{t("description.line1")}</span>
         <span>{t("description.line2")}</span>
       </div>
 
-      {/* description less than 400px */}
-      <div
-        className={cn(
-          "font-playfair xss:hidden mb-6 flex flex-col items-center text-center text-[18px] leading-relaxed",
-        )}
-      >
+      {/* Description — below 400px */}
+      <div className="font-playfair xss:hidden mb-6 text-center text-[18px] leading-relaxed">
         {t("description.line1")} {t("description.line2")}
       </div>
 
-      {/* button */}
-      <AnimatedArrowButton
+      {/* Shiny button */}
+      <Link
         href={`/${locale}/project-start`}
-        label={t("button")}
-      />
+        className="cta-shiny group focus-visible:outline-custom-primary relative isolate inline-flex max-w-full items-center justify-center overflow-hidden rounded-full p-[2.3px] shadow-[0_0_20px_#1e9dbd55,0_0_45px_#1e9dbd26] hover:shadow-[0_0_28px_#1e9dbd88,0_0_60px_#1e9dbd40] focus-visible:outline-2 focus-visible:outline-offset-4"
+      >
+        {/* Rotating border light */}
+        <span
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-0 overflow-hidden rounded-full"
+        >
+          <span className="cta-shiny-rotation absolute top-1/2 left-1/2 aspect-square w-[300%] -translate-x-1/2 -translate-y-1/2">
+            <span className="cta-shiny-arc absolute inset-0 brightness-150" />
+            <span className="cta-shiny-arc-hover absolute inset-0 brightness-150" />
+          </span>
+        </span>
+
+        {/* Inner surface */}
+        <span className="cta-shiny-surface s:px-[37px] s:py-[15px] relative z-10 inline-flex w-full items-center justify-center overflow-hidden rounded-full px-[33px] py-[13px] md:px-[40px] lg:px-[44px] lg:py-[16.5px] 2xl:px-[51.5px] 2xl:py-[18.5px]">
+          {/* Grain */}
+          <span
+            aria-hidden="true"
+            className="cta-shiny-grain pointer-events-none absolute inset-0"
+          />
+
+          {/* Inner glow */}
+          <span
+            aria-hidden="true"
+            className="cta-shiny-glow pointer-events-none absolute inset-0 brightness-150"
+          />
+
+          {/* Label */}
+          <span className="xss:text-[16.6px] s:text-[17.5px] mlg:text-[20.2px] 3xl:text-[24.8px] relative z-10 text-[15.6px] leading-normal font-medium sm:text-[18.4px] md:text-[19.3px] lg:text-[22px] xl:text-[23px] 2xl:text-[24px]">
+            {t("button")}
+          </span>
+        </span>
+      </Link>
     </div>
   );
 };

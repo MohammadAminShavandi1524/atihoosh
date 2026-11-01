@@ -32,11 +32,9 @@ export default function IndexPage({ params }: PageProps<"/[locale]">) {
       <OurCustomers />
 
       {/* How We Run Software Project  stiky title !!*/}
-
       <ProcessSection />
 
       {/* team section */}
-
       <TeamSection />
     </div>
   );

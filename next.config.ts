@@ -8,6 +8,10 @@ const nextConfig: NextConfig = {
         protocol: "https",
         hostname: "atihoosh.s3.ir-thr-at1.arvanstorage.ir",
       },
+      {
+        protocol: "https",
+        hostname: "atihooshbonyanco.s3.ir-thr-at1.arvanstorage.ir",
+      },
     ],
   },
 };

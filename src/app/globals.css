@@ -411,4 +411,131 @@
   .faServicesExpandButton:hover::after {
     transform: scaleX(1);
   }
+
+  /* =========================
+     CTA SHINY BUTTON
+  ========================= */
+  .cta-shiny {
+    --shiny-fill: var(--primary);
+    --shiny-label: #ffffff;
+    --shiny-accent: #1e9dbd;
+    --shiny-accent-soft: color-mix(in srgb, var(--shiny-accent) 35%, white);
+    --shiny-speed: 3s;
+    --shiny-ease: 450ms;
+
+    color: var(--shiny-label);
+    background: color-mix(in srgb, var(--shiny-accent) 35%, transparent);
+
+    box-shadow:
+      0 0 16px color-mix(in srgb, var(--shiny-accent) 15%, transparent),
+      0 0 32px color-mix(in srgb, var(--shiny-accent) 6%, transparent);
+
+    transition: box-shadow var(--shiny-ease) ease;
+  }
+
+  .dark .cta-shiny {
+    --shiny-fill: var(--secondary-bg);
+  }
+
+  .cta-shiny:is(:hover, :focus-visible) {
+    box-shadow:
+      0 0 22px color-mix(in srgb, var(--shiny-accent) 32%, transparent),
+      0 0 48px color-mix(in srgb, var(--shiny-accent) 14%, transparent);
+  }
+
+  .cta-shiny-rotation {
+    animation: cta-shiny-spin var(--shiny-speed) linear infinite;
+  }
+
+  .cta-shiny-arc {
+    background: conic-gradient(
+      from 0deg,
+      transparent 0deg,
+      transparent 285deg,
+      var(--shiny-accent) 325deg,
+      var(--shiny-accent-soft) 350deg,
+      transparent 360deg
+    );
+  }
+
+  .cta-shiny-arc-hover {
+    opacity: 0;
+
+    background: conic-gradient(
+      from 0deg,
+      transparent 0deg,
+      transparent 230deg,
+      var(--shiny-accent) 290deg,
+      var(--shiny-accent-soft) 340deg,
+      white 352deg,
+      transparent 360deg
+    );
+
+    transition: opacity var(--shiny-ease) ease;
+  }
+
+  .cta-shiny:is(:hover, :focus-visible) .cta-shiny-arc-hover {
+    opacity: 1;
+  }
+
+  .cta-shiny-surface {
+    background: var(--shiny-fill);
+    box-shadow: inset 0 1px 0 rgb(255 255 255 / 8%);
+  }
+
+  .cta-shiny-grain {
+    opacity: 0.12;
+
+    background-image: radial-gradient(
+      circle,
+      var(--shiny-accent-soft) 0.6px,
+      transparent 0.8px
+    );
+    background-size: 4px 4px;
+
+    mask-image: linear-gradient(to bottom, transparent, black);
+  }
+
+  .cta-shiny-glow {
+    opacity: 0;
+    transform: translateY(35%);
+
+    background: radial-gradient(
+      ellipse at 50% 120%,
+      color-mix(in srgb, var(--shiny-accent) 50%, transparent),
+      transparent 70%
+    );
+
+    transition:
+      opacity var(--shiny-ease) ease,
+      transform var(--shiny-ease) ease;
+  }
+
+  .cta-shiny:is(:hover, :focus-visible) .cta-shiny-glow {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  @keyframes cta-shiny-spin {
+    to {
+      rotate: 360deg;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .cta-shiny-rotation {
+      animation: none;
+    }
+
+    .cta-shiny,
+    .cta-shiny-arc-hover,
+    .cta-shiny-glow {
+      transition: none;
+    }
+
+    .cta-shiny .lucide {
+      transition: none;
+      translate: none;
+    }
+  }
 }
