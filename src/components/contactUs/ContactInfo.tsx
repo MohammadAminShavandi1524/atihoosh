@@ -73,7 +73,18 @@ const ContactInfo = ({}: ContactInfoProps) => {
         {/* infos */}
         <div className="mt-8 space-y-5 sm:mt-10 sm:space-y-6">
           <ContactItem label={t("addressLabel")} Logo={MapPin}>
-            {t("addressValue")}
+            <div className="flex flex-col gap-y-4">
+              <p>
+                <span className="font-semibold">
+                  {locale === "en" ? "Head Office: " : "دفتر مرکزی: "}
+                </span>
+                {t("addressValue")}
+              </p>
+
+              <p>{t("addressValue2")}</p>
+
+              <p>{t("addressValue3")}</p>
+            </div>
           </ContactItem>
 
           <ContactItem Logo={Mail} label={t("emailLabel")}>
@@ -104,6 +115,16 @@ const ContactInfo = ({}: ContactInfoProps) => {
               {locale === "en"
                 ? "+98 21 4462 4084"
                 : englishToPersianNumber("+98 21 4462 4084")}
+            </Link>
+
+            <Link
+              href="tel:+989006079834"
+              dir="ltr"
+              className="hover:text-primary inline-block transition-colors"
+            >
+              {locale === "en"
+                ? "+98 900 607 9834"
+                : englishToPersianNumber("+98 900 607 9834")}
             </Link>
           </ContactItem>
         </div>

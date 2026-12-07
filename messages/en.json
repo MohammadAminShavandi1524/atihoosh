@@ -164,10 +164,17 @@
   "AboutPage": {
     "HeroSection": {
       "titlePart1": "ATI Hoosh Bonyan",
-      "titlePart2": "Industrial Intelligence Company",
-      "description1": "We transform technology into a competitive advantage. By combining engineering expertise, industrial knowledge, and advanced software development, we create intelligent solutions that transform the way organizations operate. Our software is more than just a tool—it is a driving force behind smarter decisions, higher productivity, and sustainable growth.",
-      "description2": "We bridge the gap between industry and technology by delivering solutions that improve accuracy, reduce costs, minimize human error, and accelerate the digital transformation of businesses and industries.",
-      "description3": "For us, innovation is more than developing software; it is about creating technologies that make industries smarter, faster, and more competitive."
+      "titlePart2": "Leading the Way in IT",
+
+      "description1": "ATI Hoosh Bonyan leverages specialized expertise, an innovative mindset and cutting-edge technologies to deliver comprehensive information technology and digital transformation solutions for businesses.",
+
+      "description2": "We believe that information technology is more than just a supporting tool; it is one of the fundamental pillars of organizational development, productivity, and success. That is why we strive to facilitate business growth and progress by delivering integrated solutions tailored to the needs and objectives of each organization.",
+
+      "description3": "ATI Hoosh Bonyan offers a wide range of services, including the design and development of intelligent monitoring systems for industrial machinery and production lines; the development of corporate, e-commerce, and industrial websites; visual identity creation and digital graphic design services; the design, implementation, and support of network infrastructure; help desk services; specialized consulting; and the supply of hardware and networking equipment and components.",
+
+      "description4": "As the specialized information technology subsidiary of <strong>ATI Abzar Pishro</strong>, ATI Hoosh Bonyan benefits from the experience, reputation, and more than two decades of commercial activity of its parent company. This valuable foundation, combined with technical expertise and a specialized approach, enables us to deliver reliable and professional services to our clients and business partners.",
+
+      "description5": "At ATI Hoosh Bonyan, our goal is not merely to provide technology services but to create value, develop intelligent infrastructure, and continuously support businesses on their journey toward growth and progress."
     },
     "StatsSection": {
       "successfulProjects": "Successful Projects",
@@ -273,8 +280,10 @@
       "badge": "Contact Info",
       "title": "Reach us directly",
 
-      "addressLabel": "Address",
-      "addressValue": "Unit 4, Second Floor, Ghaem Building, No. 23, Tabatabaei Alley, Ashrafi Esfahani Street, after Hemmat Bridge, Tehran, Iran",
+      "addressLabel": "Addresses",
+      "addressValue": "Ati Hoosh Bonyan Company, Units 1 and 2, 18th Floor, West T2 Block, Artemis Tower, Chitgar, Tehran, Iran",
+      "addressValue2": "Unit 4, Second Floor, Ghaem Building, No. 23, Tabatabaei Alley, Ashrafi Esfahani Street, after Hemmat Bridge, Tehran, Iran",
+      "addressValue3": "Unit 10, No. 10, Mokhberi Street, Punak, Tehran, Iran",
 
       "emailLabel": "Email",
       "phoneLabel": "Phone",

@@ -37,7 +37,7 @@ const OurCustomers = () => {
         </div>
 
         {/* Companies */}
-        <div className=" grid w-full max-w-[1200px] 2xl:max-w-[1400px] grid-cols-[minmax(240px,1fr)]   gap-y-8 md:grid-cols-[repeat(2,minmax(240px,1fr))] lg:grid-cols-[repeat(4,minmax(240px,1fr))]">
+        <div className="grid w-full max-w-[1200px] grid-cols-[minmax(240px,1fr)] gap-y-8 md:grid-cols-[repeat(2,minmax(240px,1fr))] lg:grid-cols-[repeat(4,minmax(240px,1fr))] 2xl:max-w-[1400px]">
           {/* Ati Abzar Pishro */}
           <div className="min-w-[240px] [&_span]:whitespace-nowrap">
             <Companies />
@@ -105,9 +105,7 @@ const OurCustomers = () => {
                 </motion.div>
               </div>
 
-              <span className={labelClassName}>
-                {isEn ? "Rcut Online Store" : "فروشگاه اینترنتی آرکات"}
-              </span>
+              <span className={labelClassName}>{isEn ? "Rcut" : "آرکات"}</span>
             </motion.div>
           </Link>
 
@@ -124,7 +122,7 @@ const OurCustomers = () => {
                 className="relative h-[115px] w-[115px]"
               >
                 <Image
-                  src="/dorod.webp"
+                  src="/aseman_logo.webp"
                   alt={isEn ? "Aseman Nama Doroud" : "آسمان نمای دورود"}
                   fill
                   sizes="115px"
