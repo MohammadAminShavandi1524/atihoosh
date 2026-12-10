@@ -17,6 +17,13 @@
     "Navigation": {
       "home": "Home",
       "whatWeDo": "What we do",
+      "portfolio": "Portfolio",
+      "portfolioItems": {
+        "websiteDesign": "Website Design",
+        "networkImplementation": "Network Implementation",
+        "logoDesign": "Logo Design",
+        "stationeryDesign": "Letterhead & Stationery Design"
+      },
       "aboutUs": "About us",
       "contactUs": "Contact us",
       "blog": "Blog",
@@ -47,7 +54,7 @@
       },
 
       "2": {
-        "title": "Intelligent Website & Software Development",
+        "title": "Enterprise Software Design & Development",
         "subTitle": "We transform your ideas into powerful digital products by designing and developing custom website and intelligent software base on your business needs."
       },
 
@@ -114,29 +121,87 @@
       "description1": "From idea to deployment — we design and develop software solutions tailored to your business needs.",
       "description2": "From IT infrastructure and software development to AI-powered solutions, we help businesses build, grow, and innovate."
     },
+
     "services": {
-      "sectionTitle": "Our Services",
       "sectionHeading": "What We Offer",
-      "learnMore": "Learn more",
+      "servicesTitle": "Our services include:",
+
       "cards": {
-        "web": {
-          "title": "Intelligent Software",
-          "description": "We develop intelligent software solutions and AI-powered technologies to help industries optimize their processes, increase efficiency, and make smarter data-driven decisions."
+        "website": {
+          "title": "Website Design & Development",
+          "subtitle": "A Professional Presence in the Digital World",
+          "description": "Your website is the digital storefront of your business and one of the most important tools for connecting with customers. We design and develop custom websites tailored to your business identity and requirements, providing a professional platform for presenting services, showcasing products, and attracting new customers. With user-friendly design, optimized performance, and scalable architecture, our websites help you communicate more effectively with your audience, simplify communication and sales processes, and remain accessible to customers regardless of time or location.",
+          "items": [
+            "Corporate and business website design",
+            "Industrial and specialized website design",
+            "E-commerce website development",
+            "Online booking and appointment systems",
+            "Custom websites and enterprise portals"
+          ]
         },
-        "mobile": {
-          "title": "Automation",
-          "description": "We optimize your business processes with intelligent automation solutions, improving efficiency, accuracy, and operational speed."
+
+        "enterpriseSoftware": {
+          "title": "Enterprise Software Design & Development",
+          "subtitle": "Smarter Processes, Integrated Business Management",
+          "description": "Managing multiple business departments without unified access to information can be time-consuming and complex. By designing and developing enterprise software tailored to your organizational structure and requirements, we integrate workflows and simplify information management. These solutions reduce repetitive tasks, prevent data fragmentation, and provide accurate management reports, helping you manage organizational resources more effectively, improve employee performance, and make better-informed decisions for business growth.",
+          "items": [
+            "Customer Relationship Management (CRM) systems",
+            "Enterprise Resource Planning (ERP) systems",
+            "Office automation and workflow management",
+            "Warehouse and inventory management systems",
+            "Custom web-based software development"
+          ]
         },
-        "ai": {
-          "title": "Network Setup & Support",
-          "description": "We design, install, and support secure network infrastructures to provide reliable connectivity and stable performance for your business."
+
+        "network": {
+          "title": "Network & IT Support Services",
+          "subtitle": "Reliable Infrastructure, Uninterrupted Business",
+          "description": "A reliable and stable IT infrastructure plays a vital role in organizational productivity and business continuity. We design, implement, and support computer networks and IT infrastructure to provide a secure, stable, and dependable environment for your operations. Through effective equipment management, network performance monitoring, disruption prevention, and data protection, we help minimize technical concerns so you can focus on your core operations and business growth with greater confidence.",
+          "items": [
+            "Network design and implementation",
+            "Automated network backup systems",
+            "Network monitoring and reporting",
+            "Passive and active network services",
+            "Network and server virtualization",
+            "Security and surveillance systems (CCTV, alarm systems, and attendance systems)",
+            "Technical network support",
+            "Network security",
+            "Voice over IP (VoIP)",
+            "Corporate email solutions"
+          ]
         },
-        "consulting": {
-          "title": "Web & Mobile App Development",
-          "description": "We build fast, scalable, and modern applications from scratch — tailored to your business logic and goals."
+
+        "visualIdentity": {
+          "title": "Visual Identity & Graphic Design",
+          "subtitle": "A Distinctive Identity, A Lasting Impression",
+          "description": "Visual identity is the visual language of your brand and one of the first elements that creates a distinctive impression of your business. By designing consistent visual elements aligned with your brand personality, we help establish a professional and unified business image. From logo design to corporate stationery and promotional materials, every detail is designed to ensure consistency across your visual communications, creating a cohesive, recognizable, and memorable identity at every customer touchpoint.",
+          "items": [
+            "Logo and brand mark design",
+            "Logo animation and motion design",
+            "Visual identity and brand guidelines",
+            "Business card design",
+            "Letterhead and corporate stationery design",
+            "Catalog and brochure design"
+          ]
+        },
+
+        "hardware": {
+          "title": "Hardware Consulting & Supply",
+          "subtitle": "Smart Choices, Powerful Performance",
+          "description": "Selecting the right hardware directly impacts the speed, quality, and productivity of organizational operations. By assessing your technical requirements, operational scale, and business growth objectives, we help you select and source suitable equipment. Our professional pre-purchase consulting helps you avoid unnecessary expenses and acquire equipment tailored to your actual needs, while ensuring the flexibility to expand and upgrade in the future.",
+          "items": [
+            "Enterprise server consulting and supply",
+            "Network equipment supply at the lowest market prices",
+            "Office and industrial computer systems",
+            "System upgrades and optimization",
+            "Data storage equipment with guaranteed product authenticity",
+            "Hardware components and peripheral equipment",
+            "Assessment and evaluation of existing hardware"
+          ]
         }
       }
     },
+
     "howWeWork": {
       "sectionTitle": "Our Approach",
       "sectionHeading": "Our Process",
