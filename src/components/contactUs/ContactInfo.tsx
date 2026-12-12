@@ -1,15 +1,8 @@
 "use client";
 
 import Link from "next/link";
-import {
-  Instagram,
-  Linkedin,
-  Mail,
-  MapPin,
-  Phone,
-  Send,
-  X,
-} from "lucide-react";
+import Image from "next/image";
+import { Mail, MapPin, Phone } from "lucide-react";
 import { ContactItem } from "./contactItem";
 import { useLocale, useTranslations } from "next-intl";
 import { englishToPersianNumber } from "@/lib/utils";
@@ -23,20 +16,28 @@ interface ContactInfoProps {}
 
 const socials = [
   {
-    icon: Instagram,
+    name: "Instagram",
+    image: "/socials/insta.webp",
     href: "https://www.instagram.com/atihooshbonyan?igsh=dHdvbHdkcXNiZGRn",
+    className: "",
   },
   {
-    icon: Linkedin,
+    name: "LinkedIn",
+    image: "/socials/linkedin.svg",
     href: "https://www.linkedin.com/in/ati-hooshbonyan?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+    className: "scale-[1.28]",
   },
   {
-    icon: X,
-    href: "#",
+    name: "Telegram",
+    image: "/socials/Telegram_logo.webp",
+    href: "https://t.me/atihooshbonyanco",
+    className: "",
   },
   {
-    icon: Send,
-    href: "telegram.com/atihooshbonyanco",
+    name: "Bale",
+    image: "/socials/bale.webp",
+    href: "https://ble.ir/Atihooshbonyan_co",
+    className: "scale-[1.21]",
   },
 ];
 
@@ -139,14 +140,22 @@ const ContactInfo = ({}: ContactInfoProps) => {
           </h3>
 
           <div className="mt-5 flex flex-wrap gap-3 sm:mt-6">
-            {socials.map(({ icon: Icon, href }, index) => (
+            {socials.map(({ name, image, href, className }) => (
               <Link
-                key={index}
+                key={name}
                 href={href}
                 target="_blank"
-                className="border-muted-foreground hover:border-primary hover:text-primary text-primary-hover flex size-10 items-center justify-center rounded-xl border transition-colors sm:size-11 xl:size-12"
+                rel="noopener noreferrer"
+                aria-label={name}
+                className="border-muted-foreground hover:border-primary flex size-10 items-center justify-center rounded-xl border transition-colors sm:size-11 xl:size-12"
               >
-                <Icon className="size-4 sm:size-5" />
+                <Image
+                  src={image}
+                  alt={name}
+                  width={28}
+                  height={28}
+                  className={`size-6 object-contain sm:size-7 ${className}`}
+                />
               </Link>
             ))}
           </div>

@@ -2,8 +2,9 @@
 
 import { useLocale, useTranslations } from "next-intl";
 import Link from "next/link";
+import Image from "next/image";
 import { cn } from "@/lib/utils";
-import { Instagram, Linkedin, Mail, Send } from "lucide-react";
+import { Mail } from "lucide-react";
 
 export default function FooterContent() {
   const locale = useLocale();
@@ -23,12 +24,15 @@ export default function FooterContent() {
           <Link className="footer-link" href={`/${locale}/what-we-do`}>
             {t("links.whatWeDo")}
           </Link>
+
           <Link className="footer-link" href={`/${locale}/aboutUs`}>
             {t("links.aboutUs")}
           </Link>
+
           <Link className="footer-link" href={`/${locale}/blogs`}>
             {t("links.blog")}
           </Link>
+
           <Link className="footer-link" href={`/${locale}/project-start`}>
             {t("links.projectStart")}
           </Link>
@@ -38,6 +42,7 @@ export default function FooterContent() {
           <Link className="footer-link" href={`/${locale}/contact-us`}>
             {t("links.conatctUs")}
           </Link>
+
           <Link className="footer-link" href={`/${locale}/talent`}>
             {t("links.talent")}
           </Link>
@@ -46,32 +51,68 @@ export default function FooterContent() {
 
       {/* socials */}
       <div className="s:mt-15 mt-10 mb-7.5 flex items-center gap-x-3 xl:mt-20 xl:mb-10">
-        <Link href="mailto:info@atihooshbonyan.com">
-          <Mail className="text-primary size-6 cursor-pointer" />
+        <Link href="mailto:info@atihooshbonyan.com" aria-label="Email">
+          <Mail className="text-primary size-7 cursor-pointer" />
         </Link>
 
         <Link
-          href="https://telegram.com/atihooshbonyanco"
+          href="https://t.me/atihooshbonyanco"
           target="_blank"
           rel="noopener noreferrer"
+          aria-label="Telegram"
         >
-          <Send className="text-primary size-6 cursor-pointer" />
+          <Image
+            src="/socials/Telegram_logo.webp"
+            alt="Telegram"
+            width={28}
+            height={28}
+            className="size-7 object-contain"
+          />
         </Link>
 
         <Link
           href="https://www.instagram.com/atihooshbonyan?igsh=dHdvbHdkcXNiZGRn"
           target="_blank"
           rel="noopener noreferrer"
+          aria-label="Instagram"
         >
-          <Instagram className="text-primary size-6 cursor-pointer" />
+          <Image
+            src="/socials/insta.webp"
+            alt="Instagram"
+            width={28}
+            height={28}
+            className="size-7 object-contain"
+          />
         </Link>
 
         <Link
           href="https://www.linkedin.com/in/ati-hooshbonyan?utm_source=share_via&utm_content=profile&utm_medium=member_android"
           target="_blank"
           rel="noopener noreferrer"
+          aria-label="LinkedIn"
         >
-          <Linkedin className="text-primary size-6 cursor-pointer ps-0.5" />
+          <Image
+            src="/socials/linkedin.svg"
+            alt="LinkedIn"
+            width={28}
+            height={28}
+            className="size-7 scale-[1.28] object-contain"
+          />
+        </Link>
+
+        <Link
+          href="https://ble.ir/Atihooshbonyan_co"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Bale"
+        >
+          <Image
+            src="/socials/bale.webp"
+            alt="Bale"
+            width={28}
+            height={28}
+            className="size-7 scale-[1.21] object-contain"
+          />
         </Link>
       </div>
 
