@@ -57,7 +57,7 @@ const MobileMenuNav = () => {
       </Link>
 
       {/* Portfolio */}
-      <div>
+      {/* <div>
         <button
           type="button"
           aria-expanded={portfolioOpen}
@@ -78,7 +78,7 @@ const MobileMenuNav = () => {
           />
         </button>
 
-        {/* Portfolio submenu */}
+      
         <div
           id="mobile-portfolio-menu"
           inert={!portfolioOpen}
@@ -104,7 +104,7 @@ const MobileMenuNav = () => {
             </ul>
           </div>
         </div>
-      </div>
+      </div> */}
 
       {/* Other navigation links */}
       {links.map((item) => (

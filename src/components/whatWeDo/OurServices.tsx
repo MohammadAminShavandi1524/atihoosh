@@ -18,21 +18,23 @@ interface ServiceConfig {
 const serviceItems: ServiceConfig[] = [
   {
     key: "website",
-    imageSrc: "/whatWeDo/44.webp",
+    imageSrc: "/whatWeDo/1.webp",
   },
   {
     key: "enterpriseSoftware",
-    imageSrc: "/whatWeDo/11.webp",
+    imageSrc: "/whatWeDo/2.webp",
   },
   {
     key: "network",
-    imageSrc: "/whatWeDo/33.webp",
+    imageSrc: "/whatWeDo/3.webp",
   },
   {
     key: "visualIdentity",
+    imageSrc: "/whatWeDo/4.webp",
   },
   {
     key: "hardware",
+    imageSrc: "/whatWeDo/5.webp",
   },
 ];
 

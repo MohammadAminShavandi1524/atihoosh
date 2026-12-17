@@ -87,7 +87,7 @@ const Nav = ({
         </li>
 
         {/* portfolio */}
-        <li
+        {/* <li
           className="group relative"
           onMouseEnter={() => {
             portfolioHovered.current = true;
@@ -123,7 +123,7 @@ const Nav = ({
             <ChevronDown className="size-4.5 rtl:mt-px ltr:mt-0.5 transition-transform duration-300 group-focus-within:rotate-180 group-hover:rotate-180" />
           </span>
 
-          {/* portfolio dropdown */}
+        
           <div
             className={cn(
               "invisible absolute -start-1 top-full z-50 min-w-64 translate-y-2 pt-4 opacity-0 transition-all duration-200 rtl:translate-x-6",
@@ -145,7 +145,7 @@ const Nav = ({
               ))}
             </ul>
           </div>
-        </li>
+        </li> */}
 
         {/* about us */}
         <li>

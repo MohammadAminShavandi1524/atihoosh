@@ -1,16 +1,28 @@
 "use client";
 
 import { useTranslations } from "next-intl";
+import { useEffect, useRef } from "react";
 import HWWStep from "./HWWStep";
 import HWWMobileSteps from "./HWWMobileSteps";
+import { initHowWeWorkAnimation } from "./HowWeWork.animation";
 
 interface HowWeWorkProps {}
 
 const HowWeWork = ({}: HowWeWorkProps) => {
   const t = useTranslations("whatWeDo.howWeWork");
+  const sectionRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    if (!sectionRef.current) return;
+
+    return initHowWeWorkAnimation(sectionRef.current);
+  }, []);
 
   return (
-    <div className="border-y-border mt-12 border-y pt-12 pb-16 md:mt-20 md:pt-15 md:pb-25">
+    <div
+      ref={sectionRef}
+      className="border-y-border mt-12 border-y pt-12 pb-16 md:mt-20 md:pt-15 md:pb-25"
+    >
       <div className="w90 flex flex-col px-4 md:px-8 lg:px-16 xl:px-24">
         {/* title */}
         <div className="text-primary mb-8 text-lg md:mb-10 md:text-xl">
@@ -24,8 +36,7 @@ const HowWeWork = ({}: HowWeWorkProps) => {
 
         {/* desktop */}
         <div className="mlg:flex relative hidden flex-row items-center justify-between gap-x-10">
-          
-          <div className="bg-primary absolute top-6 left-1/2 h-px w-[78%] 3xl:w-[80%] -translate-x-1/2 ltr:translate-x-[-50%] rtl:translate-x-[-52%]" />
+          <div className="hww-line bg-primary 3xl:w-[80%] absolute top-6 left-1/2 h-px w-[78%] -translate-x-1/2 ltr:translate-x-[-50%] rtl:translate-x-[-52%]" />
 
           <HWWStep
             title={t("steps.discovery.title")}

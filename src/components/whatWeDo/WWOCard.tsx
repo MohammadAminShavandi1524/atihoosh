@@ -46,7 +46,7 @@ const WWOCard = ({
         {/* Image */}
         <div
           className={cn(
-            "border-border bg-secondary-bg relative aspect-[1328/800] w-full overflow-hidden rounded-2xl border",
+            "relative aspect-[1614/974] w-full overflow-hidden rounded-2xl",
             imageClassName,
           )}
         >
@@ -59,10 +59,10 @@ const WWOCard = ({
               className="object-contain"
             />
           ) : (
-            <div className="bg-primary/5 absolute inset-0 flex flex-col items-center justify-center gap-y-4">
+            <div className="absolute inset-0 flex flex-col items-center justify-center gap-y-4">
               <ImageIcon className="text-primary/40 size-12 stroke-1 sm:size-16" />
 
-              <span className="text-muted-foreground text-sm">1328 × 800</span>
+              <span className="text-muted-foreground text-sm">1614 × 974</span>
             </div>
           )}
         </div>
@@ -93,7 +93,7 @@ const WWOCard = ({
 
         {/* Services list */}
         {services.length > 0 && (
-          <div className="border-border-secondary/30 border-t pt-5 sm:pt-6">
+          <div className="  pt-2 sm:pt-3">
             <ul
               className={cn(
                 "grid grid-cols-1 gap-x-5 gap-y-3 sm:gap-y-4",
