@@ -6,11 +6,11 @@ const nextConfig: NextConfig = {
     remotePatterns: [
       {
         protocol: "https",
-        hostname: "atihoosh.s3.ir-thr-at1.arvanstorage.ir",
+        hostname: "**",
       },
       {
-        protocol: "https",
-        hostname: "atihooshbonyanco.s3.ir-thr-at1.arvanstorage.ir",
+        protocol: "http",
+        hostname: "**",
       },
     ],
   },

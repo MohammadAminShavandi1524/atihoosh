@@ -121,7 +121,7 @@ const Page = () => {
             {blog.title}
           </h1>
 
-          <div className="text-muted-foreground mb-6 text-justify text-base leading-8 sm:text-lg lg:pe-10 lg:text-xl">
+          <div className="text-muted-foreground mb-6 text-justify text-base leading-8 whitespace-pre-wrap sm:text-lg lg:pe-10 lg:text-xl">
             {blog.description}
           </div>
 

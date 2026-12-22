@@ -14,7 +14,7 @@ export function BlogSection({ title, paragraphs }: BlogSectionProps) {
         {paragraphs.map((paragraph, index) => (
           <p
             key={index}
-            className="text-muted-foreground text-justify text-base leading-8 sm:text-lg md:leading-9"
+            className="text-muted-foreground text-justify text-base leading-8 whitespace-pre-wrap sm:text-lg md:leading-9"
           >
             {paragraph}
           </p>

@@ -31,12 +31,7 @@ const BlogSummary = ({
 
   return (
     <article className="relative h-fit overflow-hidden rounded-2xl">
-      {/* index */}
-      <div className="text-primary border-primary bg-tertiary absolute top-3 left-3 z-10 rounded-full border px-3 py-1.5 text-xs sm:top-4 sm:left-4 sm:px-4 sm:py-2 sm:text-sm lg:top-5 lg:left-4.5 lg:text-base">
-        {typeof indexNumber === "number"
-          ? String(indexNumber).padStart(2, "0")
-          : indexNumber}
-      </div>
+     
 
       {/* image */}
       <div className="relative aspect-[16/9] w-full overflow-hidden">
