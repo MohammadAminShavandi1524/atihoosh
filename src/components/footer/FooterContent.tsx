@@ -4,12 +4,13 @@ import { useLocale, useTranslations } from "next-intl";
 import Link from "next/link";
 import Image from "next/image";
 import { cn } from "@/lib/utils";
-import { Mail } from "lucide-react";
 
 export default function FooterContent() {
   const locale = useLocale();
   const isRtl = locale === "fa";
   const t = useTranslations("Footer");
+
+  const socialIconClassName = "size-7 object-contain";
 
   return (
     <div className={cn("flex flex-col", isRtl && "text-right")}>
@@ -52,7 +53,13 @@ export default function FooterContent() {
       {/* socials */}
       <div className="s:mt-15 mt-10 mb-7.5 flex items-center gap-x-3 xl:mt-20 xl:mb-10">
         <Link href="mailto:info@atihooshbonyan.com" aria-label="Email">
-          <Mail className="text-primary size-7 cursor-pointer" />
+          <Image
+            src="/socials/1.png"
+            alt="Email"
+            width={28}
+            height={28}
+            className={socialIconClassName}
+          />
         </Link>
 
         <Link
@@ -62,11 +69,11 @@ export default function FooterContent() {
           aria-label="Telegram"
         >
           <Image
-            src="/socials/Telegram_logo.webp"
+            src="/socials/2.png"
             alt="Telegram"
             width={28}
             height={28}
-            className="size-7 object-contain"
+            className={socialIconClassName}
           />
         </Link>
 
@@ -77,11 +84,11 @@ export default function FooterContent() {
           aria-label="Instagram"
         >
           <Image
-            src="/socials/insta.webp"
+            src="/socials/3.png"
             alt="Instagram"
             width={28}
             height={28}
-            className="size-7 object-contain"
+            className={socialIconClassName}
           />
         </Link>
 
@@ -92,11 +99,11 @@ export default function FooterContent() {
           aria-label="LinkedIn"
         >
           <Image
-            src="/socials/linkedin.svg"
+            src="/socials/4.png"
             alt="LinkedIn"
             width={28}
             height={28}
-            className="size-7 scale-[1.28] object-contain"
+            className={socialIconClassName}
           />
         </Link>
 
@@ -107,11 +114,11 @@ export default function FooterContent() {
           aria-label="Bale"
         >
           <Image
-            src="/socials/bale.webp"
+            src="/socials/5.png"
             alt="Bale"
             width={28}
             height={28}
-            className="size-7 scale-[1.21] object-contain"
+            className={socialIconClassName}
           />
         </Link>
       </div>

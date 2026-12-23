@@ -17,27 +17,23 @@ interface ContactInfoProps {}
 const socials = [
   {
     name: "Instagram",
-    image: "/socials/insta.webp",
+    image: "/socials/3.png",
     href: "https://www.instagram.com/atihooshbonyan?igsh=dHdvbHdkcXNiZGRn",
-    className: "",
   },
   {
     name: "LinkedIn",
-    image: "/socials/linkedin.svg",
+    image: "/socials/4.png",
     href: "https://www.linkedin.com/in/ati-hooshbonyan?utm_source=share_via&utm_content=profile&utm_medium=member_android",
-    className: "scale-[1.28]",
   },
   {
     name: "Telegram",
-    image: "/socials/Telegram_logo.webp",
+    image: "/socials/2.png",
     href: "https://t.me/atihooshbonyanco",
-    className: "",
   },
   {
     name: "Bale",
-    image: "/socials/bale.webp",
+    image: "/socials/5.png",
     href: "https://ble.ir/Atihooshbonyan_co",
-    className: "scale-[1.21]",
   },
 ];
 
@@ -140,7 +136,7 @@ const ContactInfo = ({}: ContactInfoProps) => {
           </h3>
 
           <div className="mt-5 flex flex-wrap gap-3 sm:mt-6">
-            {socials.map(({ name, image, href, className }) => (
+            {socials.map(({ name, image, href }) => (
               <Link
                 key={name}
                 href={href}
@@ -154,7 +150,7 @@ const ContactInfo = ({}: ContactInfoProps) => {
                   alt={name}
                   width={28}
                   height={28}
-                  className={`size-6 object-contain sm:size-7 ${className}`}
+                  className="size-6 object-contain sm:size-7"
                 />
               </Link>
             ))}
