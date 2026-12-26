@@ -107,7 +107,9 @@ const Page = () => {
 
   const blog = locale === "fa" ? blogData.fa.parent : blogData.en.parent;
 
-  const children = locale === "fa" ? blogData.fa.child : blogData.en.child;
+  const children = [
+    ...(locale === "fa" ? blogData.fa.child : blogData.en.child),
+  ].sort((a, b) => a.id - b.id);
 
   return (
     <div
