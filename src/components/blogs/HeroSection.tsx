@@ -3,9 +3,17 @@
 import Stats from "./Stats";
 import { useTranslations } from "next-intl";
 
-interface HeroSectionProps {}
+interface HeroSectionProps {
+  articlesPublished: number;
+  topicsCovered: number;
+  loading: boolean;
+}
 
-const HeroSection = ({}: HeroSectionProps) => {
+const HeroSection = ({
+  articlesPublished,
+  topicsCovered,
+  loading,
+}: HeroSectionProps) => {
   const t = useTranslations("Blogs.HeroSection");
 
   return (
@@ -30,10 +38,14 @@ const HeroSection = ({}: HeroSectionProps) => {
         </div>
 
         {/* divider */}
-        <div className="max-lg:hidden from-background to-primary mb-6 h-12 w-px rounded-full bg-linear-to-t sm:h-14 md:mb-8 md:h-16" />
+        <div className="from-background to-primary mb-6 h-12 w-px rounded-full bg-linear-to-t max-lg:hidden sm:h-14 md:mb-8 md:h-16" />
 
         {/* stats */}
-        <Stats />
+        <Stats
+          articlesPublished={articlesPublished}
+          topicsCovered={topicsCovered}
+          loading={loading}
+        />
       </div>
     </section>
   );
