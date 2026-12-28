@@ -32,7 +32,9 @@ const LatestBlogs = ({ blogs }: LatestBlogsProps) => {
 
   const [showAll, setShowAll] = useState(false);
 
-  const visibleBlogs = showAll ? blogs.slice(0, 8) : blogs.slice(0, 4);
+  const sortedBlogs = [...blogs].sort((a, b) => b.id - a.id);
+
+  const visibleBlogs = showAll ? sortedBlogs : sortedBlogs.slice(0, 4);
 
   return (
     <section className="w90 px-5 sm:px-6 lg:px-10 xl:px-16 2xl:px-24">
